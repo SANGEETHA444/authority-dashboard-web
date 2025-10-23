@@ -1,6 +1,5 @@
 import * as React from "react";
 import { cva, type VariantProps } from "class-variance-authority";
-
 import { cn } from "@/lib/utils";
 
 const badgeVariants = cva(
@@ -17,13 +16,21 @@ const badgeVariants = cva(
     defaultVariants: {
       variant: "default",
     },
-  },
+  }
 );
 
-export interface BadgeProps extends React.HTMLAttributes<HTMLDivElement>, VariantProps<typeof badgeVariants> {}
-
-function Badge({ className, variant, ...props }: BadgeProps) {
-  return <div className={cn(badgeVariants({ variant }), className)} {...props} />;
+// ⚡ Use React.FC to automatically include `children` and `className`
+export interface BadgeProps extends VariantProps<typeof badgeVariants> {
+  className?: string;
+  children?: React.ReactNode;
 }
 
-export { Badge, badgeVariants };
+export const Badge: React.FC<BadgeProps> = ({ variant, className, children, ...props }) => {
+  return (
+    <div className={cn(badgeVariants({ variant }), className)} {...props}>
+      {children}
+    </div>
+  );
+};
+
+export { badgeVariants };

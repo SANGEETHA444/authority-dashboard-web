@@ -7,6 +7,7 @@ import Index from "./pages/Index";
 import Reports from "./pages/Reports";
 import Donations from "./pages/Donations";
 import NotFound from "./pages/NotFound";
+import Post from "@/pages/post";
 
 const queryClient = new QueryClient();
 

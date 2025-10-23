@@ -113,13 +113,6 @@ const Donations = () => {
               Manage relief campaigns and track donations
             </p>
           </div>
-          <Button
-            onClick={() => setIsCreateDialogOpen(true)}
-            className="gap-2 bg-gradient-ocean hover:opacity-90 transition-opacity"
-          >
-            <Plus className="h-4 w-4" />
-            Create New Campaign
-          </Button>
         </div>
 
         {/* Statistics Cards */}

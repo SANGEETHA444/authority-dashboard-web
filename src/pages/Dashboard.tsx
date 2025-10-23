@@ -75,9 +75,9 @@ const Dashboard = () => {
               variant="accent"
             />
             <QuickActionButton
-              label="Post Campaign"
+              label="Post"
               icon={PlusCircle}
-              onClick={() => navigate("/donations")}
+              onClick={() => navigate("/post")}
               variant="warning"
             />
           </div>
