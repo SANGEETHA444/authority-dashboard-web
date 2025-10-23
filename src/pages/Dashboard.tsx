@@ -77,7 +77,7 @@ const Dashboard = () => {
             <QuickActionButton
               label="Post Campaign"
               icon={PlusCircle}
-              onClick={() => console.log("Post Campaign")}
+              onClick={() => navigate("/donations")}
               variant="warning"
             />
           </div>

@@ -131,5 +131,5 @@ export const ReportMap = ({ reports, onReportClick }: ReportMapProps) => {
     };
   }, [reports, onReportClick]);
 
-  return <div ref={mapRef} className="w-full h-full" />;
+  return <div ref={mapRef} className="w-full h-full relative z-0" />;
 };
