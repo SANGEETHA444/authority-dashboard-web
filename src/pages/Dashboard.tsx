@@ -71,7 +71,7 @@ const Dashboard = () => {
             <QuickActionButton
               label="View Donations"
               icon={HandCoins}
-              onClick={() => console.log("View Donations")}
+              onClick={() => navigate("/donations")}
               variant="accent"
             />
             <QuickActionButton
