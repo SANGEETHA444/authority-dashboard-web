@@ -1,6 +1,7 @@
 import { StatCard } from "@/components/dashboard/StatCard";
 import { QuickActionButton } from "@/components/dashboard/QuickActionButton";
 import { RecentActivity } from "@/components/dashboard/RecentActivity";
+import { useNavigate } from "react-router-dom";
 import { 
   AlertTriangle, 
   IndianRupee, 
@@ -12,6 +13,8 @@ import {
 } from "lucide-react";
 
 const Dashboard = () => {
+  const navigate = useNavigate();
+
   return (
     <div className="min-h-screen bg-gradient-subtle">
       {/* Header */}
@@ -62,7 +65,7 @@ const Dashboard = () => {
             <QuickActionButton
               label="View Reports"
               icon={FileText}
-              onClick={() => console.log("View Reports")}
+              onClick={() => navigate("/reports")}
               variant="default"
             />
             <QuickActionButton
